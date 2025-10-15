@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Bliss Bakery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Sweet Bliss Bakery</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Freshly Baked, Daily Happiness</h1>
+    <p>Delight in every bite with our handcrafted pastries, cakes, and breads.</p>
+  </section>
+
+  <section id="featured" class="slideshow">
+    <h2>Featured Products</h2>
+    <div class="slider">
+      <div class="slides">
+        <input type="radio" name="radio-btn" id="radio1" checked>
+        <input type="radio" name="radio-btn" id="radio2">
+        <input type="radio" name="radio-btn" id="radio3">
+
+        <div class="slide first">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Cupcakes">
+          <p>Chocolate Dream Cupcakes</p>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87" alt="Croissants">
+          <p>Flaky Butter Croissants</p>
+        </div>
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1576618148400-f54bed99fc31" alt="Cakes">
+          <p>Signature Celebration Cakes</p>
+        </div>
+
+        <!-- Automatic navigation -->
+        <div class="navigation-auto">
+          <div class="auto-btn1"></div>
+          <div class="auto-btn2"></div>
+          <div class="auto-btn3"></div>
+        </div>
+
+        <!-- Manual navigation -->
+        <div class="navigation-manual">
+          <label for="radio1" class="manual-btn"></label>
+          <label for="radio2" class="manual-btn"></label>
+          <label for="radio3" class="manual-btn"></label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>At Sweet Bliss Bakery, we blend tradition and creativity to bake treats that bring people together. From our ovens to your table, we promise freshness, flavor, and a little bit of love in every product.</p>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 Sweet Bliss Bakery | Follow us on <a href="#">Instagram</a></p>
+  </footer>
+
+  <script>
+    // Auto-play for slideshow
+    let counter = 1;
+    setInterval(() => {
+      document.getElementById('radio' + counter).checked = true;
+      counter++;
+      if (counter > 3) counter = 1;
+    }, 4000);
+  </script>
+</body>
+</html>
